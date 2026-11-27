@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "Vælg metoden til at generere avatarer.",
+        "AvatarTypeTitle": "Avatartype",
+        "DataURLsDescription": "Hvis du aktiverer dette, sendes billederne med hovedanmodningen, så de indlæses meget hurtigere. Især større billeder kan dog gøre API-anmodningerne betydeligt større.",
+        "DataURLsTitle": "Brug data-URL'er",
+        "ShowInVisitorLogDescription": "Hvis du aktiverer dette, vises avataren også i besøgsloggen.",
+        "ShowInVisitorLogTitle": "Vis i besøgsloggen"
+    }
+}
