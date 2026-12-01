@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "בחירת אופן יצירת תמונות הפרופיל.",
+        "AvatarTypeTitle": "סוג תמונת הפרופיל",
+        "DataURLsDescription": "הפעלת אפשרות זו שולחת את התמונות בבקשה הראשית, כך שהן נטענות מהר הרבה יותר. עם זאת, במיוחד בתמונות גדולות יותר, הדבר עלול לנפח את בקשות ה-API.",
+        "DataURLsTitle": "שימוש בכתובות URL מסוג data",
+        "ShowInVisitorLogDescription": "הפעלת אפשרות זו מציגה את תמונת הפרופיל גם ביומן המבקרים.",
+        "ShowInVisitorLogTitle": "הצגה ביומן המבקרים"
+    }
+}
