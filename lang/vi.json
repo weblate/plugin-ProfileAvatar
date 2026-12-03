@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "Chọn chế độ tạo ảnh đại diện.",
+        "AvatarTypeTitle": "Loại ảnh đại diện",
+        "DataURLsDescription": "Bật tùy chọn này sẽ gửi hình ảnh trong yêu cầu chính, giúp tải nhanh hơn nhiều, nhưng có thể làm tăng đáng kể kích thước yêu cầu API, đặc biệt với hình ảnh lớn.",
+        "DataURLsTitle": "Sử dụng URL dữ liệu",
+        "ShowInVisitorLogDescription": "Bật tùy chọn này cũng hiển thị ảnh đại diện trong Nhật ký khách truy cập.",
+        "ShowInVisitorLogTitle": "Hiển thị trong Nhật ký khách truy cập"
+    }
+}
