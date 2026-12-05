@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "เลือกโหมดสำหรับสร้างอวตาร",
+        "AvatarTypeTitle": "ประเภทอวตาร",
+        "DataURLsDescription": "เมื่อเปิดใช้งาน ระบบจะส่งรูปภาพมาพร้อมกับคำขอหลัก ทำให้โหลดได้เร็วขึ้นมาก แต่โดยเฉพาะเมื่อรูปภาพมีขนาดใหญ่ อาจทำให้คำขอ API มีขนาดใหญ่ขึ้นมาก",
+        "DataURLsTitle": "ใช้ data URL",
+        "ShowInVisitorLogDescription": "เมื่อเปิดใช้งาน จะแสดงอวตารในบันทึกการเข้าชมด้วย",
+        "ShowInVisitorLogTitle": "แสดงในบันทึกการเข้าชม"
+    }
+}
