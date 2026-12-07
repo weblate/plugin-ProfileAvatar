@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "Vali avataride genereerimise režiim.",
+        "AvatarTypeTitle": "Avatari tüüp",
+        "DataURLsDescription": "Selle lubamisel saadetakse pildid põhipäringuga, mistõttu laaditakse need palju kiiremini, kuid eriti suurte piltide puhul võib see API-päringute mahtu märkimisväärselt suurendada.",
+        "DataURLsTitle": "Kasuta andme-URL-e",
+        "ShowInVisitorLogDescription": "Selle lubamisel näidatakse avatari ka külastuste logis.",
+        "ShowInVisitorLogTitle": "Näita külastuste logis"
+    }
+}
