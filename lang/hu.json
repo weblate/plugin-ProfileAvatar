@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "Válassza ki az avatárok létrehozásának módját.",
+        "AvatarTypeTitle": "Avatár típusa",
+        "DataURLsDescription": "Ha engedélyezi, a képek a fő kérésben kerülnek továbbításra, így sokkal gyorsabban töltődnek be. Különösen nagyobb képek esetén azonban ez jelentősen megnövelheti az API-kérések méretét.",
+        "DataURLsTitle": "Adat-URL-ek használata",
+        "ShowInVisitorLogDescription": "Ha engedélyezi, az avatár a látogatói naplóban is megjelenik.",
+        "ShowInVisitorLogTitle": "Megjelenítés a látogatói naplóban"
+    }
+}
