@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "Pasirinkite profilio atvaizdų generavimo režimą.",
+        "AvatarTypeTitle": "Profilio atvaizdo tipas",
+        "DataURLsDescription": "Įjungus šią parinktį, vaizdai perduodami pagrindinėje užklausoje, todėl jie įkeliami daug greičiau. Tačiau tai gali padidinti API užklausų apimtį, ypač kai vaizdai dideli.",
+        "DataURLsTitle": "Naudoti data URL",
+        "ShowInVisitorLogDescription": "Įjungus šią parinktį, profilio atvaizdas taip pat rodomas lankytojų žurnale.",
+        "ShowInVisitorLogTitle": "Rodyti lankytojų žurnale"
+    }
+}
