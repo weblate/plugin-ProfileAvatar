@@ -1,1 +1,10 @@
-{}
+{
+    "ProfileAvatar": {
+        "AvatarTypeDescription": "Agħżel il-modalità għall-ġenerazzjoni tal-avatars.",
+        "AvatarTypeTitle": "Tip ta' Avatar",
+        "DataURLsDescription": "Jekk tattiva dan, l-immaġnijiet jintbagħtu fit-talba prinċipali, u b'hekk jitgħabbew ħafna aktar malajr, iżda speċjalment b'immaġnijiet akbar dan jista' jkabbar iżżejjed it-talbiet tal-API.",
+        "DataURLsTitle": "Uża data URLs",
+        "ShowInVisitorLogDescription": "Jekk tattiva dan, l-avatar jintwera wkoll fir-Reġistru tal-Viżitaturi.",
+        "ShowInVisitorLogTitle": "Uri fir-Reġistru tal-Viżitaturi"
+    }
+}
